@@ -314,3 +314,114 @@
 2023-09-21 13:14:18.045 DEBUG 11080 --- [http-nio-8080-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
 2023-09-21 13:14:18.045 DEBUG 11080 --- [http-nio-8080-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Writing [DSTA.Security.LoginSecurity.Entity.response.DataResponse@12c8623a]
 2023-09-21 13:14:18.045 DEBUG 11080 --- [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-09-24 13:35:52.135 DEBUG 288 --- [restartedMain] o.springframework.web.filter.CorsFilter  : Filter 'corsFilter' configured for use
+2023-09-24 13:35:53.140 DEBUG 288 --- [restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2023-09-24 13:35:53.293 DEBUG 288 --- [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 11 mappings in 'requestMappingHandlerMapping'
+2023-09-24 13:35:53.380 DEBUG 288 --- [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2023-09-24 13:35:53.417 DEBUG 288 --- [restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2023-09-24 13:35:54.729 DEBUG 288 --- [task-1] org.hibernate.SQL                        : create table shoes (id bigint not null auto_increment, brand varchar(255), color varchar(255), name_product varchar(255), price float, size integer, primary key (id)) engine=InnoDB
+2023-09-24 13:35:54.811 DEBUG 288 --- [task-1] org.hibernate.SQL                        : create table user (id bigint not null auto_increment, authority varchar(255), date varchar(255), email varchar(255), name varchar(255), password varchar(255), tel varchar(255), user_name varchar(255), primary key (id)) engine=InnoDB
+2023-09-24 13:35:54.976 ERROR 288 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2023-09-24 13:36:28.629 DEBUG 6436 --- [restartedMain] o.springframework.web.filter.CorsFilter  : Filter 'corsFilter' configured for use
+2023-09-24 13:36:29.544 DEBUG 6436 --- [restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2023-09-24 13:36:29.722 DEBUG 6436 --- [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 11 mappings in 'requestMappingHandlerMapping'
+2023-09-24 13:36:29.797 DEBUG 6436 --- [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2023-09-24 13:36:29.833 DEBUG 6436 --- [restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2023-09-24 13:38:42.256  INFO 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-09-24 13:38:42.258 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2023-09-24 13:38:42.260 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2023-09-24 13:38:42.261 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2023-09-24 13:38:42.266 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@72b88815
+2023-09-24 13:38:42.268 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@114778d1
+2023-09-24 13:38:42.271 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2023-09-24 13:38:42.272  INFO 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 15 ms
+2023-09-24 13:38:42.377 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/shoes/list-shoes", parameters={}
+2023-09-24 13:38:42.398 DEBUG 6436 --- [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to DSTA.Security.LoginSecurity.Controller.ShoesController#getAllShoes()
+2023-09-24 13:38:42.675 DEBUG 6436 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : select shoes0_.id as id1_0_, shoes0_.brand as brand2_0_, shoes0_.color as color3_0_, shoes0_.name_product as name_pro4_0_, shoes0_.price as price5_0_, shoes0_.size as size6_0_ from shoes shoes0_
+2023-09-24 13:38:42.790 DEBUG 6436 --- [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:38:42.793 DEBUG 6436 --- [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Writing [[]]
+2023-09-24 13:38:42.838 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-09-24 13:39:07.848 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/register", parameters={}
+2023-09-24 13:39:07.860  WARN 6436 --- [http-nio-8080-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported]
+2023-09-24 13:39:07.861 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 405 METHOD_NOT_ALLOWED
+2023-09-24 13:39:07.875 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-09-24 13:39:07.882 DEBUG 6436 --- [http-nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2023-09-24 13:39:07.928 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:39:07.930 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sun Sep 24 13:39:07 ICT 2023, status=405, error=Method Not Allowed, trace=org.springframe (truncated)...]
+2023-09-24 13:39:08.025 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 405
+2023-09-24 13:40:34.200 DEBUG 6436 --- [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/register", parameters={}
+2023-09-24 13:40:34.202  WARN 6436 --- [http-nio-8080-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' not supported]
+2023-09-24 13:40:34.203 DEBUG 6436 --- [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 405 METHOD_NOT_ALLOWED
+2023-09-24 13:40:34.206 DEBUG 6436 --- [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-09-24 13:40:34.207 DEBUG 6436 --- [http-nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2023-09-24 13:40:34.210 DEBUG 6436 --- [http-nio-8080-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:40:34.212 DEBUG 6436 --- [http-nio-8080-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sun Sep 24 13:40:34 ICT 2023, status=405, error=Method Not Allowed, trace=org.springframe (truncated)...]
+2023-09-24 13:40:34.216 DEBUG 6436 --- [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 405
+2023-09-24 13:40:43.866 DEBUG 6436 --- [http-nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/register", parameters={}
+2023-09-24 13:40:43.868 DEBUG 6436 --- [http-nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to DSTA.Security.LoginSecurity.Controller.UserController#register(UserRegisterDto)
+2023-09-24 13:40:43.956 DEBUG 6436 --- [http-nio-8080-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [DSTA.Security.LoginSecurity.Dto.UserRegisterDto@fe010c5]
+2023-09-24 13:40:44.227 DEBUG 6436 --- [http-nio-8080-exec-6] org.hibernate.SQL                        : insert into user (authority, date, email, name, password, tel, user_name) values (?, ?, ?, ?, ?, ?, ?)
+2023-09-24 13:40:44.273 DEBUG 6436 --- [http-nio-8080-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:40:44.274 DEBUG 6436 --- [http-nio-8080-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Writing [DSTA.Security.LoginSecurity.Entity.response.DataResponse@3c5f36b]
+2023-09-24 13:40:44.278 DEBUG 6436 --- [http-nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-09-24 13:41:21.091 DEBUG 6436 --- [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/login", parameters={}
+2023-09-24 13:41:21.092 DEBUG 6436 --- [http-nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to DSTA.Security.LoginSecurity.Controller.UserController#login(UserLogin)
+2023-09-24 13:41:21.098 DEBUG 6436 --- [http-nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [DSTA.Security.LoginSecurity.Dto.UserLogin@315782db]
+2023-09-24 13:41:21.248 DEBUG 6436 --- [http-nio-8080-exec-8] org.hibernate.SQL                        : select userentity0_.id as id1_1_, userentity0_.authority as authorit2_1_, userentity0_.date as date3_1_, userentity0_.email as email4_1_, userentity0_.name as name5_1_, userentity0_.password as password6_1_, userentity0_.tel as tel7_1_, userentity0_.user_name as user_nam8_1_ from user userentity0_ where userentity0_.user_name=?
+2023-09-24 13:41:21.964 DEBUG 6436 --- [http-nio-8080-exec-8] org.hibernate.SQL                        : select userentity0_.id as id1_1_, userentity0_.authority as authorit2_1_, userentity0_.date as date3_1_, userentity0_.email as email4_1_, userentity0_.name as name5_1_, userentity0_.password as password6_1_, userentity0_.tel as tel7_1_, userentity0_.user_name as user_nam8_1_ from user userentity0_ where userentity0_.user_name=?
+2023-09-24 13:41:21.971 DEBUG 6436 --- [http-nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:41:21.971 DEBUG 6436 --- [http-nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Writing [DSTA.Security.LoginSecurity.Entity.response.DataResponse@7749c561]
+2023-09-24 13:41:21.978 DEBUG 6436 --- [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-09-24 13:44:00.775 DEBUG 6436 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/list-user", parameters={}
+2023-09-24 13:44:00.783 DEBUG 6436 --- [http-nio-8080-exec-2] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2023-09-24 13:44:00.789 DEBUG 6436 --- [http-nio-8080-exec-2] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2023-09-24 13:44:00.789 DEBUG 6436 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2023-09-24 13:44:00.791 DEBUG 6436 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-09-24 13:44:00.791 DEBUG 6436 --- [http-nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2023-09-24 13:44:00.795 DEBUG 6436 --- [http-nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:44:00.796 DEBUG 6436 --- [http-nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sun Sep 24 13:44:00 ICT 2023, status=404, error=Not Found, message=No message available,  (truncated)...]
+2023-09-24 13:44:00.798 DEBUG 6436 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2023-09-24 13:44:27.670 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/find-user/1", parameters={}
+2023-09-24 13:44:27.672 DEBUG 6436 --- [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to DSTA.Security.LoginSecurity.Controller.UserController#findID(Long)
+2023-09-24 13:44:27.708 DEBUG 6436 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : select count(*) as col_0_0_ from user userentity0_ where userentity0_.id=?
+2023-09-24 13:44:27.722 DEBUG 6436 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : select userentity0_.id as id1_1_, userentity0_.authority as authorit2_1_, userentity0_.date as date3_1_, userentity0_.email as email4_1_, userentity0_.name as name5_1_, userentity0_.password as password6_1_, userentity0_.tel as tel7_1_, userentity0_.user_name as user_nam8_1_ from user userentity0_ where userentity0_.id=?
+2023-09-24 13:44:27.725 DEBUG 6436 --- [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:44:27.726 DEBUG 6436 --- [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Writing [DSTA.Security.LoginSecurity.Entity.response.DataResponse@45017a10]
+2023-09-24 13:44:27.728 DEBUG 6436 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-09-24 13:44:37.847 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/update-user/1", parameters={}
+2023-09-24 13:44:37.849  WARN 6436 --- [http-nio-8080-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' not supported]
+2023-09-24 13:44:37.849 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 405 METHOD_NOT_ALLOWED
+2023-09-24 13:44:37.850 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for POST "/error", parameters={}
+2023-09-24 13:44:37.851 DEBUG 6436 --- [http-nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2023-09-24 13:44:37.854 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:44:37.854 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sun Sep 24 13:44:37 ICT 2023, status=405, error=Method Not Allowed, trace=org.springframe (truncated)...]
+2023-09-24 13:44:37.857 DEBUG 6436 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 405
+2023-09-24 13:44:59.635 DEBUG 6436 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : PUT "/api/v1/update-user/1", parameters={}
+2023-09-24 13:44:59.637 DEBUG 6436 --- [http-nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to DSTA.Security.LoginSecurity.Controller.UserController#updateInformation(Long, UserEntity)
+2023-09-24 13:44:59.662 DEBUG 6436 --- [http-nio-8080-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [DSTA.Security.LoginSecurity.Entity.UserEntity@2e12c93d]
+2023-09-24 13:44:59.666 DEBUG 6436 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : select count(*) as col_0_0_ from user userentity0_ where userentity0_.id=?
+2023-09-24 13:44:59.668 DEBUG 6436 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : select userentity0_.id as id1_1_, userentity0_.authority as authorit2_1_, userentity0_.date as date3_1_, userentity0_.email as email4_1_, userentity0_.name as name5_1_, userentity0_.password as password6_1_, userentity0_.tel as tel7_1_, userentity0_.user_name as user_nam8_1_ from user userentity0_ where userentity0_.id=?
+2023-09-24 13:44:59.828 DEBUG 6436 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : update user set authority=?, date=?, email=?, name=?, password=?, tel=?, user_name=? where id=?
+2023-09-24 13:44:59.845 DEBUG 6436 --- [http-nio-8080-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:44:59.845 DEBUG 6436 --- [http-nio-8080-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Writing [DSTA.Security.LoginSecurity.Entity.response.DataResponse@dc9a731]
+2023-09-24 13:44:59.847 DEBUG 6436 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-09-24 13:45:11.882 DEBUG 6436 --- [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/find-user/1", parameters={}
+2023-09-24 13:45:11.883 DEBUG 6436 --- [http-nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to DSTA.Security.LoginSecurity.Controller.UserController#findID(Long)
+2023-09-24 13:45:11.886 DEBUG 6436 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : select count(*) as col_0_0_ from user userentity0_ where userentity0_.id=?
+2023-09-24 13:45:11.890 DEBUG 6436 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : select userentity0_.id as id1_1_, userentity0_.authority as authorit2_1_, userentity0_.date as date3_1_, userentity0_.email as email4_1_, userentity0_.name as name5_1_, userentity0_.password as password6_1_, userentity0_.tel as tel7_1_, userentity0_.user_name as user_nam8_1_ from user userentity0_ where userentity0_.id=?
+2023-09-24 13:45:11.893 DEBUG 6436 --- [http-nio-8080-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-09-24 13:45:11.894 DEBUG 6436 --- [http-nio-8080-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Writing [DSTA.Security.LoginSecurity.Entity.response.DataResponse@bb1a170]
+2023-09-24 13:45:11.896 DEBUG 6436 --- [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
